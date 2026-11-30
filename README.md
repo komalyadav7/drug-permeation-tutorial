@@ -10,5 +10,5 @@ This tutorial aims to study the permeation of a drug molecule (acetaminophen) th
    <p align="center">
    <img width="40%" alt="drug_popc" src="https://github.com/user-attachments/assets/8004b941-4826-44d1-a3ca-53bb776a3d4b" />
    </p>
-The full documentation for the tutorial can be found [here]([url](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012958/v1)).
+The full documentation for the tutorial can be found [here](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012958/v1).
 
